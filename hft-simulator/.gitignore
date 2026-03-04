@@ -1,0 +1,35 @@
+# 编译产物
+obj/
+*.o
+*.out
+hft_simulator
+test_*
+!tests/test_*.c
+
+# 日志文件
+logs/*.log
+*.log
+
+# 调试文件
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# 性能分析
+gmon.out
+*.gcda
+*.gcno
+*.gcov
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 备份文件
+*.bak
+*.tmp
